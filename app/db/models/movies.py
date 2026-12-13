@@ -1,1 +1,0 @@
-"""Movie table: owned by one user"""
